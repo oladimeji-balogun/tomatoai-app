@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "TomatoAI",
+    "initError": "Failed to start the app. Please restart."
+  },
+  "home": {
+    "title": "TomatoAI",
+    "subtitle": "Tomato Disease Diagnosis",
+    "description": "Take a photo of your tomato leaf or upload one from your gallery to identify diseases and get treatment guidance.",
+    "takePhoto": "Take Photo",
+    "uploadGallery": "Upload from Gallery",
+    "cameraPermissionDenied": "Camera access is required to take photos. Please enable it in your device settings."
+  },
+  "diagnose": {
+    "analyseLeaf": "Analyse Leaf",
+    "analysing": "Analysing...",
+    "retake": "Retake",
+    "error": "Something went wrong during analysis. Please try again."
+  },
+  "result": {
+    "scanAgain": "Scan Again",
+    "confidence": "Confidence",
+    "disease": "Disease",
+    "treatmentTitle": "Treatment"
+  },
+  "severity": {
+    "high": "High",
+    "medium": "Medium",
+    "low": "Low",
+    "none": "None"
+  },
+  "treatment": {
+    "moreInfo": "More Information",
+    "showLess": "Show Less",
+    "localProducts": "Local Products"
+  }
+}

@@ -1,0 +1,470 @@
+{
+  "version": "1.0.0",
+  "language_codes": ["en", "yo"],
+  "diseases": [
+    {
+      "class_name": "Bacterial_spot",
+      "severity": "moderate",
+      "en": {
+        "name": "Bacterial Spot",
+        "description": "A bacterial disease caused by Xanthomonas species. Spreads rapidly in warm, wet conditions and can affect leaves, stems, and fruit.",
+        "symptoms": [
+          "Small, water-soaked spots on leaves that turn dark brown",
+          "Spots surrounded by yellow halos",
+          "Raised, scab-like spots on fruit",
+          "Leaf yellowing and premature drop"
+        ],
+        "treatment": [
+          "Remove and destroy all infected plant material immediately",
+          "Apply copper-based bactericide spray every 7-10 days",
+          "Avoid overhead irrigation - water at the base of the plant",
+          "Do not work with plants when leaves are wet"
+        ],
+        "prevention": [
+          "Use certified disease-free seeds and transplants",
+          "Rotate crops - do not plant tomatoes in the same spot for at least 2 years",
+          "Space plants well to allow good airflow",
+          "Avoid splashing soil onto leaves when watering"
+        ]
+      },
+      "yo": {
+        "name": "Abawon Kokoro Arun (Bacterial Spot)",
+        "description": "Arun kokoro arun ti o fa nipase Xanthomonas. O tan kaakiri ni ojo ati oru gbigbona, o si le kan ewe, igi, ati eso.",
+        "symptoms": [
+          "Awon aami kekere ti o kun omi lori ewe ti o di brown dudu",
+          "Awon aami ti o yika pelu awon ila ofeefee",
+          "Awon aami ti o ga sori eso bi eegun",
+          "Ewe di ofeefee o si busi ni kutukutu"
+        ],
+        "treatment": [
+          "Yo ati pa gbogbo awon apakan igi ti o ni arun lara lẹsẹkẹsẹ",
+          "Sọ oogun copper bactericide gbogbo ojo 7-10",
+          "Maṣe daba omi lati oke - daba omi ni isalẹ igi naa",
+          "Maṣe ṣiṣẹ pẹlu awon igi nigba ti ewe ba tutu"
+        ],
+        "prevention": [
+          "Lo irugbin ati awon igi ti a fidi rẹ mulẹ pe ko ni arun",
+          "Yi irugbin pada - maṣe gbin tomati ni ibi kanna fun odun meji o kere",
+          "Fi aye sile laarin awon igi lati gba afẹfẹ to dara",
+          "Yago fun titẹ ile sori ewe nigba daba omi"
+        ]
+      }
+    },
+    {
+      "class_name": "Early_blight",
+      "severity": "moderate",
+      "en": {
+        "name": "Early Blight",
+        "description": "A fungal disease caused by Alternaria solani. One of the most common tomato diseases, affecting leaves, stems, and fruit throughout the season.",
+        "symptoms": [
+          "Dark brown spots with concentric rings, giving a target-board appearance",
+          "Spots appear first on older lower leaves",
+          "Yellow area surrounding each spot",
+          "Severe infection causes leaves to wither and drop"
+        ],
+        "treatment": [
+          "Remove infected leaves, especially from the bottom of the plant",
+          "Apply fungicide containing chlorothalonil or mancozeb",
+          "Mulch around the base to prevent soil splash",
+          "Improve plant nutrition - stressed plants are more susceptible"
+        ],
+        "prevention": [
+          "Rotate crops every 2-3 years",
+          "Remove all plant debris at end of season",
+          "Water in the morning so leaves dry during the day",
+          "Use resistant varieties where available"
+        ]
+      },
+      "yo": {
+        "name": "Arun Elu Ibẹrẹ (Early Blight)",
+        "description": "Arun elu ti Alternaria solani fa. O jẹ ọkan ninu awon arun tomati ti o wọpọ julọ, o kan ewe, igi, ati eso jakejado akoko gbingbin.",
+        "symptoms": [
+          "Awon aami brown dudu pẹlu awon oruka ti o yika ara wọn, bi ibi-afẹde",
+          "Awon aami farahan ni akọkọ lori awon ewe atijọ ni isalẹ",
+          "Agbegbe ofeefee ti o yika aami kọọkan",
+          "Ikolu to le fa ewe di gbigbe o si bọ"
+        ],
+        "treatment": [
+          "Yo awon ewe ti o ni arun, paapaa lati isalẹ igi",
+          "Lo oogun elu ti o ni chlorothalonil tabi mancozeb",
+          "Fi koriko gbigbe ni ayika isalẹ igi lati dena omi ile itanna",
+          "Mu ilọsiwaju ounjẹ igi - awon igi ti o rẹwẹsi ni irọrun ni arun"
+        ],
+        "prevention": [
+          "Yi irugbin pada gbogbo ọdun 2-3",
+          "Yọ gbogbo idoti igi ni opin akoko",
+          "Daba omi ni owurọ ki ewe le gbẹ lakoko ọjọ",
+          "Lo awon iru tomati ti o le duro si arun nibiti o ti wa"
+        ]
+      }
+    },
+    {
+      "class_name": "Healthy",
+      "severity": "none",
+      "en": {
+        "name": "Healthy",
+        "description": "No disease detected. The plant appears healthy.",
+        "symptoms": [],
+        "treatment": [],
+        "prevention": [
+          "Continue regular watering at the base of the plant",
+          "Monitor leaves weekly for early signs of disease",
+          "Maintain adequate spacing between plants for airflow",
+          "Remove weeds that can harbor pests and disease"
+        ]
+      },
+      "yo": {
+        "name": "Igi Ilera",
+        "description": "Ko si arun ti a ri. Igi naa dabi ẹni pe o ni ilera.",
+        "symptoms": [],
+        "treatment": [],
+        "prevention": [
+          "Tẹsiwaju diba omi deede ni isalẹ igi",
+          "Ṣayẹwo ewe ni gbogbo ọsẹ fun awon ami arun ni kutukutu",
+          "Ṣetọju aye to dara laarin awon igi fun afẹfẹ",
+          "Yọ awon èpo ti o le farapamọ awọn kokoro ati arun"
+        ]
+      }
+    },
+    {
+      "class_name": "Late_blight",
+      "severity": "high",
+      "en": {
+        "name": "Late Blight",
+        "description": "A highly destructive disease caused by Phytophthora infestans. Can destroy an entire crop within days under favorable conditions. Treat as an emergency.",
+        "symptoms": [
+          "Large, irregular, water-soaked grey-green patches on leaves",
+          "White fuzzy mold visible on the underside of leaves in humid conditions",
+          "Dark brown-black lesions on stems",
+          "Firm brown rot on fruit that spreads rapidly"
+        ],
+        "treatment": [
+          "Act immediately - this disease spreads extremely fast",
+          "Remove and bag all infected material, do not compost",
+          "Apply copper-based or systemic fungicide (metalaxyl) immediately",
+          "If infection is severe, remove entire affected plants",
+          "Spray remaining healthy plants preventively"
+        ],
+        "prevention": [
+          "Never plant tomatoes near potatoes - they share this pathogen",
+          "Avoid overhead watering",
+          "Ensure excellent airflow by proper spacing and pruning",
+          "Apply preventive fungicide sprays during cool, wet weather"
+        ]
+      },
+      "yo": {
+        "name": "Arun Elu Pẹ (Late Blight)",
+        "description": "Arun ti o lewu gaan ti Phytophthora infestans fa. O le parun gbogbo irugbin laarin awon ọjọ diẹ. Mu bi pajawiri.",
+        "symptoms": [
+          "Awon abulẹ nla ti ko ni apẹrẹ, ti o kun omi, grẹy-alawọ ewe lori ewe",
+          "Elu funfun ti o ni irun ti a ri ni isalẹ ewe ni ipo ojo",
+          "Awon ọgbẹ brown-dudu lori igi",
+          "Ibajẹ brown to le lori eso ti o tan kaakiri ni kiakia"
+        ],
+        "treatment": [
+          "Ṣe ni kiakia - arun yii tan kaakiri ni iyara gaan",
+          "Yọ ati fi gbogbo ohun ti o ni arun sinu apo, maṣe fi sinu compost",
+          "Lo oogun elu copper tabi systemic fungicide (metalaxyl) lẹsẹkẹsẹ",
+          "Ti ikolu ba le, yọ gbogbo awon igi ti o kan",
+          "Sọ awon igi ilera to ku ni itọju idena"
+        ],
+        "prevention": [
+          "Maṣe gbin tomati nitosi poteto - wọn pin arun kanna",
+          "Yago fun diba omi lati oke",
+          "Rii daju pe afẹfẹ n ṣan daadaa nipase aafo to dara ati gige",
+          "Lo awon oogun elu idena nigba ojo tutu ati ojo riro"
+        ]
+      }
+    },
+    {
+      "class_name": "Leaf_Mold",
+      "severity": "moderate",
+      "en": {
+        "name": "Leaf Mold",
+        "description": "A fungal disease caused by Passalora fulva. Most common in greenhouses and high-humidity environments. Rarely kills the plant but reduces yield significantly.",
+        "symptoms": [
+          "Pale green or yellow spots on the upper surface of leaves",
+          "Olive-green to brown velvety mold on the underside of leaves",
+          "Infected leaves curl, wither, and drop",
+          "Fruit infection is rare but possible"
+        ],
+        "treatment": [
+          "Remove and destroy heavily infected leaves",
+          "Improve ventilation around plants immediately",
+          "Apply fungicide containing copper or chlorothalonil",
+          "Reduce humidity by adjusting irrigation timing"
+        ],
+        "prevention": [
+          "Maintain humidity below 85% where possible",
+          "Space plants adequately and prune for airflow",
+          "Water in the morning, never in the evening",
+          "Use resistant varieties in humid growing areas"
+        ]
+      },
+      "yo": {
+        "name": "Elu Ewe (Leaf Mold)",
+        "description": "Arun elu ti Passalora fulva fa. O wọpọ julọ ninu ile ẹẹdi ati ni agbegbe ti ojo tutu gaan. Ṣọwọn pa igi ṣugbọn o dinku eso ni pataki.",
+        "symptoms": [
+          "Awon aami alawọ ewe fẹẹrẹ tabi ofeefee lori oke ewe",
+          "Elu alawọ ewe-olifi si brown ti o ni irun ni isalẹ ewe",
+          "Awon ewe ti o ni ikolu yipada, gbẹ, o si bọ",
+          "Ikolu eso ṣọwọn ṣugbọn o ṣeeṣe"
+        ],
+        "treatment": [
+          "Yọ ati pa awon ewe ti o ni ikolu gaan",
+          "Mu ilọsiwaju afẹfẹ ni ayika awon igi lẹsẹkẹsẹ",
+          "Lo oogun elu ti o ni copper tabi chlorothalonil",
+          "Din ojo tutu ku nipa yiyipada akoko diba omi"
+        ],
+        "prevention": [
+          "Ṣetọju ojo tutu ni isalẹ 85% nibiti o ti ṣeeṣe",
+          "Fi aye sile laarin awon igi ati ge fun afẹfẹ",
+          "Daba omi ni owurọ, maṣe ṣe ni irọlẹ",
+          "Lo awon iru ti o le duro si arun ni awon agbegbe ti o ni ojo tutu"
+        ]
+      }
+    },
+    {
+      "class_name": "Septoria_leaf_spot",
+      "severity": "moderate",
+      "en": {
+        "name": "Septoria Leaf Spot",
+        "description": "A fungal disease caused by Septoria lycopersici. Very common and spreads upward from the base of the plant. Does not affect fruit directly but heavy defoliation reduces yield.",
+        "symptoms": [
+          "Many small, circular spots with dark brown borders and grey-white centers",
+          "Tiny black dots visible in the center of spots (fungal fruiting bodies)",
+          "Spots appear first on lower, older leaves",
+          "Severe yellowing and leaf drop starting from the bottom"
+        ],
+        "treatment": [
+          "Remove infected lower leaves as soon as spots appear",
+          "Do not remove more than one-third of leaves at once",
+          "Apply copper-based or chlorothalonil fungicide",
+          "Mulch soil around base to prevent spore splash"
+        ],
+        "prevention": [
+          "Rotate crops - pathogen survives in soil and debris",
+          "Remove all plant residue at end of season",
+          "Keep foliage dry - water at the base only",
+          "Avoid dense planting that restricts airflow"
+        ]
+      },
+      "yo": {
+        "name": "Abawon Aami Ewe (Septoria Leaf Spot)",
+        "description": "Arun elu ti Septoria lycopersici fa. O wọpọ gaan o si tan lati isalẹ igi lọ si oke. Ko kan eso taara ṣugbọn ipadanu ewe to le dinku eso.",
+        "symptoms": [
+          "Ọpọlọpọ awon aami kekere yika pẹlu awon ila brown dudu ati aarin grẹy-funfun",
+          "Awon aami dudu kekere ti a ri ni aarin awon aami (awon ara elo elu)",
+          "Awon aami farahan ni akọkọ lori awon ewe isalẹ atijọ",
+          "Ofeefee to le ati ipadanu ewe ti o bẹrẹ lati isalẹ"
+        ],
+        "treatment": [
+          "Yọ awon ewe isalẹ ti o ni ikolu ni kete ti awon aami ba farahan",
+          "Maṣe yọ ju idamẹta awon ewe lọ ni ẹẹkan",
+          "Lo oogun elu copper tabi chlorothalonil",
+          "Fi koriko gbigbe ni ayika isalẹ lati dena itanna spore"
+        ],
+        "prevention": [
+          "Yi irugbin pada - arun n ye ninu ile ati idoti",
+          "Yọ gbogbo awọn iyoku igi ni opin akoko",
+          "Jẹ ki ewe gbẹ - daba omi ni isalẹ nikan",
+          "Yago fun gbingbin ti o kojọpọ ti o dena afẹfẹ"
+        ]
+      }
+    },
+    {
+      "class_name": "Spider_mites",
+      "severity": "moderate",
+      "en": {
+        "name": "Spider Mites",
+        "description": "An infestation by Tetranychus urticae, a tiny arachnid pest rather than a fungal disease. Thrives in hot, dry conditions. Can cause severe damage quickly if untreated.",
+        "symptoms": [
+          "Tiny yellow or white speckles on upper leaf surface",
+          "Fine silky webbing on leaves and between stems",
+          "Leaves appear bronzed, dry, and dusty",
+          "Severely affected leaves turn yellow, dry out, and drop"
+        ],
+        "treatment": [
+          "Spray plants forcefully with water to dislodge mites",
+          "Apply insecticidal soap or neem oil spray to all leaf surfaces",
+          "For severe infestation, use miticide (abamectin or bifenazate)",
+          "Repeat treatment every 5-7 days for at least 3 cycles"
+        ],
+        "prevention": [
+          "Keep plants well watered - mites thrive in dry, stressed plants",
+          "Avoid excess nitrogen fertilizer which produces tender growth mites prefer",
+          "Inspect new transplants before introducing them to your farm",
+          "Encourage natural predators like ladybirds"
+        ]
+      },
+      "yo": {
+        "name": "Kokoro Alikama Kekere (Spider Mites)",
+        "description": "Ikolu nipase Tetranychus urticae, kokoro kekere, kii se arun elu. O dagba ni ipo gbigbona, gbigbe. O le fa ibaje to le ni kiakia ti a ko ba tọju rẹ.",
+        "symptoms": [
+          "Awon aami kekere ofeefee tabi funfun lori oke ewe",
+          "Webu siliki tinrin lori ewe ati laarin awon igi",
+          "Ewe dabi bronze, gbigbe, ati erupẹ",
+          "Awon ewe ti o kan gidigidi di ofeefee, gbẹ, o si bọ"
+        ],
+        "treatment": [
+          "Sọ omi pẹlu agbara si awon igi lati jade awon kokoro",
+          "Lo ọṣẹ ipakokoro tabi epo neem si gbogbo oke ewe",
+          "Fun ikolu to le, lo miticide (abamectin tabi bifenazate)",
+          "Tun itọju ṣe ni gbogbo ọjọ 5-7 fun o kere ẹẹta"
+        ],
+        "prevention": [
+          "Jẹ ki awon igi ni omi to - awon kokoro dagba ninu awon igi gbigbe ti o rẹwẹsi",
+          "Yago fun nitrogen fertilizer pupọ ti o n gbe idagbasoke rirọ ti awon kokoro fẹ",
+          "Ṣayẹwo awon igi tuntun ṣaaju ki o to mu wọn wa si oko rẹ",
+          "Gba awon apanirun abayọ bii ladybug ni iwuri"
+        ]
+      }
+    },
+    {
+      "class_name": "Target_Spot",
+      "severity": "moderate",
+      "en": {
+        "name": "Target Spot",
+        "description": "A fungal disease caused by Corynespora cassiicola. Affects leaves, stems, and fruit. Common in warm, humid tropical conditions.",
+        "symptoms": [
+          "Brown spots with concentric rings resembling a target",
+          "Spots have a yellow halo on the outer edge",
+          "Lesions can merge to form large dead areas on leaves",
+          "Dark, sunken spots on fruit"
+        ],
+        "treatment": [
+          "Remove and destroy infected leaves",
+          "Apply fungicide containing azoxystrobin or chlorothalonil",
+          "Avoid wetting foliage during irrigation",
+          "Improve plant spacing to reduce humidity around leaves"
+        ],
+        "prevention": [
+          "Practice crop rotation with non-host crops",
+          "Remove plant debris after harvest",
+          "Apply preventive fungicide sprays during humid periods",
+          "Choose varieties with some tolerance where available"
+        ]
+      },
+      "yo": {
+        "name": "Abawon Ibi-afẹde (Target Spot)",
+        "description": "Arun elu ti Corynespora cassiicola fa. O kan ewe, igi, ati eso. O wọpọ ni ipo igbona ati ojo tutu ti awon igbo.",
+        "symptoms": [
+          "Awon aami brown pẹlu awon oruka ti o dabi ibi-afẹde",
+          "Awon aami ni ila ofeefee ni eti ode",
+          "Awon ọgbẹ le papọ lati ṣẹda awon agbegbe ti o ku lori ewe",
+          "Awon aami dudu ti o rọ si isalẹ lori eso"
+        ],
+        "treatment": [
+          "Yọ ati pa awon ewe ti o ni ikolu",
+          "Lo oogun elu ti o ni azoxystrobin tabi chlorothalonil",
+          "Yago fun tutu ewe lakoko diba omi",
+          "Mu aafo laarin awon igi pọ si lati dinku ojo tutu ni ayika ewe"
+        ],
+        "prevention": [
+          "Lo iyipada irugbin pẹlu awon irugbin ti kii se ounjẹ arun",
+          "Yọ idoti igi lẹhin ikore",
+          "Lo awon oogun elu idena lakoko awon akoko ojo tutu",
+          "Yan awon iru ti o ni ifarada diẹ nibiti o ti wa"
+        ]
+      }
+    },
+    {
+      "class_name": "Tomato_mosaic_virus",
+      "severity": "high",
+      "en": {
+        "name": "Tomato Mosaic Virus",
+        "description": "A viral disease with no cure. Once a plant is infected it cannot be saved. Management focuses entirely on preventing spread to healthy plants.",
+        "symptoms": [
+          "Light and dark green mosaic pattern on leaves",
+          "Leaves appear wrinkled, curled, or distorted",
+          "Stunted plant growth",
+          "Fruit may show yellow patches or internal browning"
+        ],
+        "treatment": [
+          "There is no cure - infected plants must be removed",
+          "Pull out and bag infected plants immediately, do not compost",
+          "Disinfect all tools that touched infected plants with bleach solution",
+          "Wash hands thoroughly after handling infected plants"
+        ],
+        "prevention": [
+          "Use certified virus-free seeds",
+          "Control aphids and whiteflies which spread the virus",
+          "Do not smoke near plants - tobacco carries related viruses",
+          "Disinfect tools regularly when moving between plants"
+        ]
+      },
+      "yo": {
+        "name": "Arun Ọlọjẹ Mosaic Tomati (Tomato Mosaic Virus)",
+        "description": "Arun ọlọjẹ kan ti ko ni arowoto. Ni kete ti igi ba ni ikolu, a ko le gba a la. Iṣakoso dojukọ patapata lori idena itankale si awon igi ilera.",
+        "symptoms": [
+          "Apẹrẹ mosaic alawọ ewe fẹẹrẹ ati dudu lori ewe",
+          "Ewe dabi ẹni pe o ti ṣọ, yipada, tabi ṣidalẹkun",
+          "Idagbasoke igi ti o duro",
+          "Eso le fi awon abulẹ ofeefee han tabi browning inu"
+        ],
+        "treatment": [
+          "Ko si arowoto - a gbọdọ yọ awon igi ti o ni ikolu",
+          "Fa jade ati fi awon igi ti o ni ikolu sinu apo lẹsẹkẹsẹ, maṣe fi sinu compost",
+          "Sọ gbogbo awon irinṣẹ ti o kan awon igi ti o ni ikolu di mimọ pẹlu omi bleach",
+          "Fo ọwọ daradara lẹhin mu awon igi ti o ni ikolu"
+        ],
+        "prevention": [
+          "Lo awon irugbin ti a fidi rẹ mulẹ pe ko ni ọlọjẹ",
+          "Ṣakoso awon aphid ati whitefly ti o tan kaakiri ọlọjẹ naa",
+          "Maṣe mu siga nitosi awon igi - taba gbe awon ọlọjẹ ti o jọra",
+          "Sọ awon irinṣẹ di mimọ nigbagbogbo nigba gbigbe laarin awon igi"
+        ]
+      }
+    },
+    {
+      "class_name": "Tomato_Yellow_Leaf_Curl_Virus",
+      "severity": "high",
+      "en": {
+        "name": "Tomato Yellow Leaf Curl Virus",
+        "description": "A viral disease spread by whiteflies (Bemisia tabaci). No cure exists. A major threat in tropical and subtropical regions including West Africa. Entire fields can be lost.",
+        "symptoms": [
+          "Leaves curl upward and inward at the edges",
+          "Leaves turn yellow, especially at the margins",
+          "Severe stunting of the whole plant",
+          "Flowers drop off before fruit can set"
+        ],
+        "treatment": [
+          "There is no cure - remove infected plants immediately",
+          "Pull out and destroy infected plants, do not leave them on the farm",
+          "Control whitefly populations on remaining plants urgently using insecticide",
+          "Use yellow sticky traps to monitor and reduce whitefly numbers"
+        ],
+        "prevention": [
+          "Use whitefly-resistant or virus-tolerant tomato varieties",
+          "Cover seedlings with insect-proof net before transplanting",
+          "Apply systemic insecticide at transplanting to protect young plants",
+          "Remove weeds around the farm that serve as whitefly reservoirs",
+          "Avoid planting near older, infected tomato fields"
+        ]
+      },
+      "yo": {
+        "name": "Arun Ọlọjẹ Yiyi Ewe Ofeefee Tomati (TYLCV)",
+        "description": "Arun ọlọjẹ ti whitefly (Bemisia tabaci) tan kaakiri. Ko si arowoto. O jẹ irokeke nla ni awon agbegbe igbo ati agbegbe subtropical pẹlu Iwọ-Oorun Afirika. Gbogbo oko le sonu.",
+        "symptoms": [
+          "Ewe yipada si oke ati si inu ni awon eti",
+          "Ewe di ofeefee, paapaa ni awon eti",
+          "Didiwo to le ti gbogbo igi",
+          "Awon ododo bọ ṣaaju ki eso to le dagba"
+        ],
+        "treatment": [
+          "Ko si arowoto - yọ awon igi ti o ni ikolu lẹsẹkẹsẹ",
+          "Fa jade ati pa awon igi ti o ni ikolu, maṣe fi silẹ lori oko",
+          "Ṣakoso awon whitefly lori awon igi to ku ni kiakia nipa lilo oogun kokoro",
+          "Lo awon idẹkun alalepo ofeefee lati ṣe abojuto ati dinku awon whitefly"
+        ],
+        "prevention": [
+          "Lo awon iru tomati ti o le duro si whitefly tabi arun ọlọjẹ",
+          "Bo awon irugbin pẹlu apapọ aabo kokoro ṣaaju gbigbe",
+          "Lo oogun kokoro systemic ni akoko gbigbe lati daabobo awon igi ọdọ",
+          "Yọ awon èpo ni ayika oko ti o nṣe bi ibi ipamọ whitefly",
+          "Yago fun gbingbin nitosi awon oko tomati atijọ ti o ni ikolu"
+        ]
+      }
+    }
+  ]
+}

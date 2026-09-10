@@ -1,0 +1,37 @@
+{
+  "app": {
+    "name": "TomatoAI",
+    "initError": "A ko le bere ohun elo naa. Jowo tun bere."
+  },
+  "home": {
+    "title": "TomatoAI",
+    "subtitle": "Ayewo Arun Tomati",
+    "description": "Ya aworan ewe tomati re tabi gbe aworan lati aaye aworan re lati mo arun ati gba itoni itoju.",
+    "takePhoto": "Ya Aworan",
+    "uploadGallery": "Gbe lati Aaye Aworan",
+    "cameraPermissionDenied": "A nilo iwole kamẹra lati ya aworan. Jowo mu u ṣiṣẹ ninu eto ẹrọ rẹ."
+  },
+  "diagnose": {
+    "analyseLeaf": "Ṣe Ayẹwo Ewé",
+    "analysing": "A n ṣe ayẹwo...",
+    "retake": "Tun Ya",
+    "error": "Nkan kan ko lọ daadaa lakoko ayẹwo. Jọwọ tun gbiyanju."
+  },
+  "result": {
+    "scanAgain": "Tun Ṣe Ayẹwo",
+    "confidence": "Igbekele",
+    "disease": "Arun",
+    "treatmentTitle": "Itọju"
+  },
+  "severity": {
+    "high": "Giga",
+    "medium": "Alabọde",
+    "low": "Kekere",
+    "none": "Ko si"
+  },
+  "treatment": {
+    "moreInfo": "Alaye Siwaju",
+    "showLess": "Fi Dinku Han",
+    "localProducts": "Awọn Ọja Agbegbe"
+  }
+}
