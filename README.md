@@ -1,79 +1,50 @@
-This is a new [**React Native**](https://reactnative.dev) project, bootstrapped using [`@react-native-community/cli`](https://github.com/react-native-community/cli).
+# TomatoAI Mobile App
 
-# Getting Started
+An offline mobile app that diagnoses tomato leaf diseases from a photo, built for smallholder farmers in places with little or no internet. Inference runs entirely on the phone with a 2.8 MB INT8 TensorFlow Lite model, and the interface, disease descriptions and treatment advice are available in **English and Yoruba**.
 
->**Note**: Make sure you have completed the [React Native - Environment Setup](https://reactnative.dev/docs/environment-setup) instructions till "Creating a new application" step, before proceeding.
+- **Model and training pipeline:** [oladimeji-balogun/tomatoai](https://github.com/oladimeji-balogun/tomatoai)
+- **Paper:** O. O. Obe and O. Balogun, "An AI-Powered Offline Diagnostic Tool for Early Detection of Tomato Diseases to Support Sustainable Agriculture in Low-Connectivity Regions," Society for the Advancement of ICT & Comparative Knowledge (SOCTHADICK) Conference, 2026.
 
-## Step 1: Start the Metro Server
+## What it does
 
-First, you will need to start **Metro**, the JavaScript _bundler_ that ships _with_ React Native.
+1. Take a photo of a tomato leaf, or pick one from the gallery.
+2. The app resizes it to 224×224 and runs a MobileNetV2 classifier on-device (CPU delegate).
+3. It shows the predicted disease, a confidence badge, a severity level, and step-by-step treatment and prevention advice.
 
-To start Metro, run the following command from the _root_ of your React Native project:
+The model recognises 10 classes: Bacterial Spot, Early Blight, Healthy, Late Blight, Leaf Mold, Septoria Leaf Spot, Spider Mites, Target Spot, Tomato Mosaic Virus and Tomato Yellow Leaf Curl Virus.
+
+**Low-confidence results are flagged, not hidden.** The confidence badge turns red below 65%, so a farmer can see when the model is unsure instead of acting on a guess. On the PlantVillage test set, predictions at or above 0.6 confidence cover 91.6% of images with 99.16% accuracy. The model has not yet been validated on field photos (see the limitations in the [model repo](https://github.com/oladimeji-balogun/tomatoai#results)).
+
+## How it works
+
+| Stage | Implementation |
+|---|---|
+| Image preprocessing | `src/utils/imagePreprocess.ts`: resize with `@bam.tech/react-native-image-resizer`, decode JPEG to uint8 RGB in pure JS with `jpeg-js` (avoids a native bridge on 2 GB RAM phones) |
+| Inference | `src/services/inferenceService.ts`: singleton `react-native-fast-tflite` model loaded once at startup; input `(1, 224, 224, 3)` uint8, output 10-way softmax |
+| Treatment lookup | `src/services/treatmentService.ts` over `src/assets/data/treatment_rules.json`, with parallel English/Yoruba fields |
+| Localisation | `i18next` with `src/i18n/en.json` and `src/i18n/yo.json`; the chosen language is saved with AsyncStorage |
+| Navigation | Typed stack navigator: Home → Diagnose → Result |
+
+No network permission is needed for diagnosis; everything the app uses is bundled.
+
+## Tech stack
+
+React Native 0.74 (Hermes), TypeScript, react-native-fast-tflite, react-native-image-picker, React Navigation, i18next.
+
+## Running it
+
+Requirements: Node 18+, JDK 17 and the Android SDK (see the [React Native environment setup](https://reactnative.dev/docs/environment-setup)). Android `minSdkVersion` is 26.
 
 ```bash
-# using npm
-npm start
-
-# OR using Yarn
-yarn start
+npm install
+npm start            # Metro bundler, in one terminal
+npm run android      # build and install on an emulator or device, in another
 ```
 
-## Step 2: Start your Application
+iOS: run `cd ios && pod install && cd ..`, then `npm run ios`. The app has been developed and tested mainly on Android.
 
-Let Metro Bundler run in its _own_ terminal. Open a _new_ terminal from the _root_ of your React Native project. Run the following command to start your _Android_ or _iOS_ app:
+The model file the app loads is `android/app/src/main/res/raw/tomato_disease.tflite`. To use a newly trained model, export it with the pipeline in the model repo and replace that file (and `src/assets/model/tomato_disease.tflite`).
 
-### For Android
+## License
 
-```bash
-# using npm
-npm run android
-
-# OR using Yarn
-yarn android
-```
-
-### For iOS
-
-```bash
-# using npm
-npm run ios
-
-# OR using Yarn
-yarn ios
-```
-
-If everything is set up _correctly_, you should see your new app running in your _Android Emulator_ or _iOS Simulator_ shortly provided you have set up your emulator/simulator correctly.
-
-This is one way to run your app — you can also run it directly from within Android Studio and Xcode respectively.
-
-## Step 3: Modifying your App
-
-Now that you have successfully run the app, let's modify it.
-
-1. Open `App.tsx` in your text editor of choice and edit some lines.
-2. For **Android**: Press the <kbd>R</kbd> key twice or select **"Reload"** from the **Developer Menu** (<kbd>Ctrl</kbd> + <kbd>M</kbd> (on Window and Linux) or <kbd>Cmd ⌘</kbd> + <kbd>M</kbd> (on macOS)) to see your changes!
-
-   For **iOS**: Hit <kbd>Cmd ⌘</kbd> + <kbd>R</kbd> in your iOS Simulator to reload the app and see your changes!
-
-## Congratulations! :tada:
-
-You've successfully run and modified your React Native App. :partying_face:
-
-### Now what?
-
-- If you want to add this new React Native code to an existing application, check out the [Integration guide](https://reactnative.dev/docs/integration-with-existing-apps).
-- If you're curious to learn more about React Native, check out the [Introduction to React Native](https://reactnative.dev/docs/getting-started).
-
-# Troubleshooting
-
-If you can't get this to work, see the [Troubleshooting](https://reactnative.dev/docs/troubleshooting) page.
-
-# Learn More
-
-To learn more about React Native, take a look at the following resources:
-
-- [React Native Website](https://reactnative.dev) - learn more about React Native.
-- [Getting Started](https://reactnative.dev/docs/environment-setup) - an **overview** of React Native and how setup your environment.
-- [Learn the Basics](https://reactnative.dev/docs/getting-started) - a **guided tour** of the React Native **basics**.
-- [Blog](https://reactnative.dev/blog) - read the latest official React Native **Blog** posts.
-- [`@facebook/react-native`](https://github.com/facebook/react-native) - the Open Source; GitHub **repository** for React Native.
+MIT. See [LICENSE](LICENSE).
