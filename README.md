@@ -2,6 +2,8 @@
 
 An offline mobile app that diagnoses tomato leaf diseases from a photo, built for smallholder farmers in places with little or no internet. Inference runs entirely on the phone with a 2.8 MB INT8 TensorFlow Lite model, and the interface, disease descriptions and treatment advice are available in **English and Yoruba**.
 
+**[Download the Android APK (v1.0.0)](https://github.com/oladimeji-balogun/tomatoai-app/releases/latest)**: Android 8.0 or newer; allow "Install unknown apps" when asked.
+
 - **Model and training pipeline:** [oladimeji-balogun/tomatoai](https://github.com/oladimeji-balogun/tomatoai)
 - **Paper:** O. O. Obe and O. Balogun, "An AI-Powered Offline Diagnostic Tool for Early Detection of Tomato Diseases to Support Sustainable Agriculture in Low-Connectivity Regions," Society for the Advancement of ICT & Comparative Knowledge (SOCTHADICK) Conference, 2026.
 
