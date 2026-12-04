@@ -9,7 +9,8 @@
     "description": "Take a photo of your tomato leaf or upload one from your gallery to identify diseases and get treatment guidance.",
     "takePhoto": "Take Photo",
     "uploadGallery": "Upload from Gallery",
-    "cameraPermissionDenied": "Camera access is required to take photos. Please enable it in your device settings."
+    "cameraPermissionDenied": "Camera access is required to take photos. Please enable it in your device settings.",
+    "photoTip": "For best results, photograph one leaf laid flat on a plain background, in good light."
   },
   "diagnose": {
     "analyseLeaf": "Analyse Leaf",
@@ -21,7 +22,9 @@
     "scanAgain": "Scan Again",
     "confidence": "Confidence",
     "disease": "Disease",
-    "treatmentTitle": "Treatment"
+    "treatmentTitle": "Treatment",
+    "unsureTitle": "Not sure",
+    "unsureText": "This result may be wrong. The app works best on one leaf against a plain background. Retake the photo that way, or check with an extension officer before treating."
   },
   "severity": {
     "high": "High",
