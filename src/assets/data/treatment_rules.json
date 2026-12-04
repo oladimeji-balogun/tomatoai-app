@@ -16,7 +16,7 @@
         ],
         "treatment": [
           "Remove and destroy all infected plant material immediately",
-          "Apply copper-based bactericide spray every 7-10 days",
+          "Apply a copper-based spray tank-mixed with mancozeb every 7-10 days, as copper alone is often not enough",
           "Avoid overhead irrigation - water at the base of the plant",
           "Do not work with plants when leaves are wet"
         ],
@@ -38,7 +38,7 @@
         ],
         "treatment": [
           "Yo ati pa gbogbo awon apakan igi ti o ni arun lara lẹsẹkẹsẹ",
-          "Sọ oogun copper bactericide gbogbo ojo 7-10",
+          "Da oogun copper po mo mancozeb ki o si sọ o gbogbo ojo 7-10, nitori copper nikan ko to nigbagbogbo",
           "Maṣe daba omi lati oke - daba omi ni isalẹ igi naa",
           "Maṣe ṣiṣẹ pẹlu awon igi nigba ti ewe ba tutu"
         ],
@@ -141,7 +141,7 @@
         "treatment": [
           "Act immediately - this disease spreads extremely fast",
           "Remove and bag all infected material, do not compost",
-          "Apply copper-based or systemic fungicide (metalaxyl) immediately",
+          "Apply a protectant fungicide (chlorothalonil or mancozeb) immediately; note that metalaxyl/mefenoxam resistance is now widespread",
           "If infection is severe, remove entire affected plants",
           "Spray remaining healthy plants preventively"
         ],
@@ -164,7 +164,7 @@
         "treatment": [
           "Ṣe ni kiakia - arun yii tan kaakiri ni iyara gaan",
           "Yọ ati fi gbogbo ohun ti o ni arun sinu apo, maṣe fi sinu compost",
-          "Lo oogun elu copper tabi systemic fungicide (metalaxyl) lẹsẹkẹsẹ",
+          "Lo oogun elu idena (chlorothalonil tabi mancozeb) lẹsẹkẹsẹ; ṣe akiyesi pe metalaxyl/mefenoxam ti padanu agbara re ni ọpọlọpọ ibi",
           "Ti ikolu ba le, yọ gbogbo awon igi ti o kan",
           "Sọ awon igi ilera to ku ni itọju idena"
         ],
