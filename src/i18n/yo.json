@@ -9,7 +9,8 @@
     "description": "Ya aworan ewe tomati re tabi gbe aworan lati aaye aworan re lati mo arun ati gba itoni itoju.",
     "takePhoto": "Ya Aworan",
     "uploadGallery": "Gbe lati Aaye Aworan",
-    "cameraPermissionDenied": "A nilo iwole kamẹra lati ya aworan. Jowo mu u ṣiṣẹ ninu eto ẹrọ rẹ."
+    "cameraPermissionDenied": "A nilo iwole kamẹra lati ya aworan. Jowo mu u ṣiṣẹ ninu eto ẹrọ rẹ.",
+    "photoTip": "Fun esi to dara ju, ya aworan ewe kan soso ti a te sori ile ti ko ni awo pupo, ni ibi ti imole wa."
   },
   "diagnose": {
     "analyseLeaf": "Ṣe Ayẹwo Ewé",
@@ -21,7 +22,9 @@
     "scanAgain": "Tun Ṣe Ayẹwo",
     "confidence": "Igbekele",
     "disease": "Arun",
-    "treatmentTitle": "Itọju"
+    "treatmentTitle": "Itọju",
+    "unsureTitle": "Ko daju",
+    "unsureText": "Esi yii le ma pe. Ohun elo yii n sise daada ju lori ewe kan soso lori ile ti ko ni awo pupo. Tun aworan ya ni ona yen, tabi bi osise ogbin leere ki o to toju re."
   },
   "severity": {
     "high": "Giga",

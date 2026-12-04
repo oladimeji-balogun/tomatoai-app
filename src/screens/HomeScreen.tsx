@@ -112,6 +112,7 @@ export function HomeScreen(): React.JSX.Element {
         <Text style={styles.title}>{t('home.title')}</Text>
         <Text style={styles.subtitle}>{t('home.subtitle')}</Text>
         <Text style={styles.description}>{t('home.description')}</Text>
+        <Text style={styles.photoTip}>{t('home.photoTip')}</Text>
 
         {permissionError !== null && (
           <Text style={styles.errorText}>{permissionError}</Text>
@@ -183,6 +184,14 @@ const styles = StyleSheet.create({
     marginTop: 12,
     textAlign: 'center',
     lineHeight: 20,
+  },
+  photoTip: {
+    fontSize: 13,
+    color: colors.text,
+    marginTop: 8,
+    textAlign: 'center',
+    lineHeight: 19,
+    fontWeight: '600',
   },
   errorText: {
     fontSize: 13,

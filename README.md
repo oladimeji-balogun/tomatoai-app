@@ -13,7 +13,9 @@ An offline mobile app that diagnoses tomato leaf diseases from a photo, built fo
 
 The model recognises 10 classes: Bacterial Spot, Early Blight, Healthy, Late Blight, Leaf Mold, Septoria Leaf Spot, Spider Mites, Target Spot, Tomato Mosaic Virus and Tomato Yellow Leaf Curl Virus.
 
-**Low-confidence results are flagged, not hidden.** The confidence badge turns red below 65%, so a farmer can see when the model is unsure instead of acting on a guess. On the PlantVillage test set, predictions at or above 0.6 confidence cover 91.6% of images with 99.16% accuracy. The model has not yet been validated on field photos (see the limitations in the [model repo](https://github.com/oladimeji-balogun/tomatoai#results)).
+**Low-confidence results are flagged, not hidden.** At 85% confidence or below, the result screen shows a "Not sure" warning and asks the farmer to retake the photo or check with an extension officer. On the PlantVillage test set, predictions at or above 0.6 confidence cover 91.6% of images with 99.16% accuracy.
+
+**Known limitation: field photos.** The model was trained only on PlantVillage lab images (one leaf on a plain background). On real field photos it is much less accurate and tends to answer Late Blight or Early Blight: in a small check on 20 PlantDoc field photos it got about 5 right. For now, photograph a single leaf laid flat on a plain background. Retraining with field photos is planned (see the [model repo](https://github.com/oladimeji-balogun/tomatoai#results)).
 
 ## How it works
 

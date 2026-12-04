@@ -7,9 +7,14 @@ interface ConfidenceBadgeProps {
   confidence: number;
 }
 
+// below this, the result screen warns that the diagnosis may be wrong.
+// on field photos (not the plain-background lab images the model was trained
+// on) wrong answers commonly score 0.6-0.8, so the old 0.65 cut-off missed them.
+export const RELIABLE_CONFIDENCE = 0.85;
+
 // determines the badge colour based on confidence thresholds
 function getConfidenceColor(confidence: number): string {
-  if (confidence > 0.85) {
+  if (confidence > RELIABLE_CONFIDENCE) {
     return colors.highConfidence;
   }
   if (confidence >= 0.65) {

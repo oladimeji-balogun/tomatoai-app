@@ -13,6 +13,7 @@ import {useTranslation} from 'react-i18next';
 import type {StackScreenProps} from '@react-navigation/stack';
 
 import {colors} from '../theme/colors';
+import {RELIABLE_CONFIDENCE} from '../components/ConfidenceBadge';
 import {ResultCard} from '../components/ResultCard';
 import {TreatmentGuide} from '../components/TreatmentGuide';
 import {treatmentService} from '../services/treatmentService';
@@ -64,6 +65,13 @@ export function ResultScreen({
           resizeMode="cover"
           accessibilityLabel="Analysed leaf image"
         />
+
+        {diagnosis.confidence <= RELIABLE_CONFIDENCE && (
+          <View style={styles.unsureBox} accessibilityRole="alert">
+            <Text style={styles.unsureTitle}>{t('result.unsureTitle')}</Text>
+            <Text style={styles.unsureText}>{t('result.unsureText')}</Text>
+          </View>
+        )}
 
         <View style={styles.cardSection}>
           <ResultCard
@@ -130,6 +138,25 @@ const styles = StyleSheet.create({
     borderRadius: 12,
     marginTop: 16,
     alignSelf: 'center',
+  },
+  unsureBox: {
+    marginTop: 20,
+    padding: 12,
+    borderRadius: 12,
+    borderWidth: 1,
+    borderColor: colors.warning,
+    backgroundColor: colors.surface,
+  },
+  unsureTitle: {
+    fontSize: 15,
+    fontWeight: '700',
+    color: colors.warning,
+  },
+  unsureText: {
+    fontSize: 13,
+    color: colors.text,
+    marginTop: 4,
+    lineHeight: 19,
   },
   cardSection: {
     marginTop: 20,
